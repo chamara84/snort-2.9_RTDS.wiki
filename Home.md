@@ -1,1 +1,1 @@
-[images/frontPage.png]
+[[images/frontPage.png]]
